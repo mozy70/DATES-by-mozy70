@@ -9,7 +9,7 @@ Additional terms under GNU GPL v3 section 7:
 (b) The author attribution "DATES by mozy70" must be preserved in the source files and in the Appropriate Legal Notices displayed by any work containing this program or a modified version of it.
 (c) Modified versions must be marked in reasonable ways as different from the original version and must not be presented as the original.
 
-DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part. This program is published with the permission, dated 9 December 2026 (Türkiye time), of one of the developers of DATES and authors of its method paper. Maintaining this program and answering questions about it are the responsibility of mozy70: please send questions and bug reports to mozy70 (the "Issues" section of the program's GitHub repository, github.com/mozy70), not to the DATES authors.
+DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part. Nothing in this text means that the DATES authors have reviewed, tested or approved the program. This program is published with the permission, dated 9 December 2026 (Türkiye time), of one of the developers of DATES and authors of its method paper. Any errors in this implementation, and any differences from the original DATES v4010, belong to this implementation and its developer (mozy70), not to DATES or its authors. Please send questions and bug reports to mozy70, not to the DATES authors: use the "Issues" section of the program's GitHub repository (github.com/mozy70/DATES-by-mozy70). These statements are not an undertaking or a warranty; the program is provided under the GNU GPL v3 and the additional terms of its licence (section 7 (b), (c)), without any warranty.
 
 Method: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625
 Sources of the ported code in the embedded engine: DATES v4010 (github.com/MoorjaniLab/DATES_v4010), reproduced through the author's own R engine; the Nelder-Mead simplex minimizer of the GNU Scientific Library (multimin/simplex2.c, GPL v3 or later); the hashit / hasharr identifier hash of EIGENSOFT / ADMIXTOOLS (admutils.c, mcio.c); the random() sequence of the GNU C Library (reimplemented).
@@ -415,7 +415,7 @@ html,body{margin:0;padding:0}
 <section class="dts-page" id="dts-p-help" hidden><div class="dts-narrow">
 <div class="dts-box dts-box-warn" id="dts-help-testnote"></div>
 <div class="dts-card"><div class="dts-card-h" data-i18n="help_title"></div><div class="dts-card-b dts-legal"><p data-i18n="help_what"></p><p data-i18n="help_engine"></p><p data-i18n="help_privacy"></p></div></div>
-<div class="dts-card" id="dts-help-perm"><div class="dts-card-h" data-i18n="hp_perm_title"></div><div class="dts-card-b dts-legal"><p data-i18n="hp_perm_1"></p><p data-i18n="hp_perm_2"></p><p data-i18n="hp_perm_3"></p><p data-i18n="hp_perm_4"></p></div></div>
+<div class="dts-card" id="dts-help-perm"><div class="dts-card-h" data-i18n="hp_perm_title"></div><div class="dts-card-b dts-legal"><p data-i18n="hp_perm_1"></p><p data-i18n="hp_perm_2"></p><p data-i18n="hp_perm_3"></p><p data-i18n="hp_perm_5"></p><p data-i18n="hp_perm_4"></p></div></div>
 <div class="dts-card" id="dts-help-use"><div class="dts-card-h" data-i18n="hp_use_title"></div><div class="dts-card-b dts-legal"><h3 data-i18n="hp_run_h"></h3><p data-i18n="hp_run_1"></p><p data-i18n="hp_run_2"></p><h3 data-i18n="hp_data_h"></h3><p data-i18n="hp_data_1"></p><p data-i18n="hp_data_2"></p><p data-i18n="hp_data_3"></p><h3 data-i18n="hp_model_h"></h3><p data-i18n="hp_model_1"></p><p data-i18n="hp_model_src"></p><p data-i18n="hp_model_2"></p><p data-i18n="hp_model_3"></p><p data-i18n="hp_model_4"></p><h3 data-i18n="hp_res_h"></h3><p data-i18n="hp_res_1"></p><p data-i18n="hp_res_2"></p><p data-i18n="hp_res_3"></p><p data-i18n="hp_res_4"></p><p data-i18n="hp_res_plot"></p><h3 data-i18n="hp_out_h"></h3><p data-i18n="hp_out_1"></p><p data-i18n="hp_out_2"></p><h3 data-i18n="hp_notes_h"></h3><p data-i18n="hp_note_1"></p><p data-i18n="hp_note_2"></p><p data-i18n="hp_note_3"></p><p data-i18n="hp_note_4"></p><p data-i18n="hp_note_5"></p></div></div>
 <div class="dts-card" id="dts-help-citecard"><div class="dts-card-h" data-i18n="hp_cite_title"></div><div class="dts-card-b dts-legal"><p data-i18n="hp_cite_1"></p><p class="dts-cite" id="dts-help-cite"></p><p data-i18n="hp_cite_2"></p></div></div>
 <div class="dts-card"><div class="dts-card-h" data-i18n="info_title"></div><div class="dts-card-b" id="dts-help-info"></div></div>
@@ -1009,7 +1009,7 @@ dts_add("test_note","Test sürümü (%s): bu ilk sürüm sınama amacıyla yayı
 dts_add("langs_own","Diller kendi dillerinde listelenmiştir.","Languages are listed in their own language.");
 dts_add("help_title","DATES by mozy70 hakkında","About DATES by mozy70");
 dts_add("help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals), iki kaynak popülasyon arasındaki karışımın kaç nesil önce gerçekleştiğini, hedef bireylerin genomundaki soy kovaryansının genetik mesafeyle azalmasından tahmin eder.","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) estimates how many generations ago two source populations mixed, from the decay of ancestry covariance with genetic distance in the genomes of the target individuals.");
-dts_add("help_engine","Bu program DATES v4010 algoritmasının JavaScript ile yazılmış eşdeğerini kullanır; kurulum ve dış program gerekmez. Motor, orijinal DATES v4010 çıktılarıyla karşılaştırılarak sınanmıştır.","This program uses a JavaScript implementation equivalent to the DATES v4010 algorithm; no installation and no external program is required. The engine has been tested by comparison with the outputs of the original DATES v4010.");
+dts_add("help_engine","Bu program DATES v4010 algoritmasının JavaScript ile yazılmış eşdeğerini kullanır; kurulum ve dış program gerekmez. Motor, orijinal DATES v4010 çıktılarıyla karşılaştırılarak mozy70 tarafından sınanmıştır.","This program uses a JavaScript implementation equivalent to the DATES v4010 algorithm; no installation and no external program is required. The engine has been tested by mozy70 by comparison with the outputs of the original DATES v4010.");
 dts_add("help_privacy","Hesap tarayıcınızda yapılır; set dosyaları bilgisayarınızdan çıkmaz ve hiçbir sunucuya yüklenmez.","All computation happens in your browser; the dataset files never leave your computer and are not uploaded to any server.");
 dts_add("help_ref","Yöntem: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625","Method: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_add("info_title","Sürüm ve ortam","Version and environment");
@@ -1329,9 +1329,10 @@ dts_add("ex_pngind","Bütün bireylerin grafikleri de (birey başına üç PNG)"
 dts_add("ex_pngset","PNG'de veri seti adını göster","Show the dataset name on PNGs");
 dts_add("ex_png_working","PNG hazırlanıyor: %s / %s","Preparing PNGs: %s of %s");
 dts_add("hp_perm_title","İzin, sorumluluk ve iletişim","Permission, responsibility and contact");
-dts_add("hp_perm_1","DATES by mozy70, DATES v4010'un bağımsız ve resmî olmayan bir uygulamasıdır. DATES yazarlarının ya da bağlı oldukları kurumların ürünü değildir; onların onayını, desteğini ya da programla bir bağını ima etmez.","DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part.");
+dts_add("hp_perm_1","DATES by mozy70, DATES v4010'un bağımsız ve resmî olmayan bir uygulamasıdır. DATES yazarlarının ya da bağlı oldukları kurumların ürünü değildir; onların onayını, desteğini ya da programla bir bağını ima etmez. Bu metindeki hiçbir ifade, DATES yazarlarının programı incelediği, test ettiği ya da onayladığı anlamına gelmez.","DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part. Nothing in this text means that the DATES authors have reviewed, tested or approved the program.");
 dts_add("hp_perm_2","Program, DATES'in geliştiricilerinden ve yöntem makalesinin yazarlarından birinin Türkiye saatiyle 9 Aralık 2026 tarihli izniyle yayımlanmaktadır.","This program is published with the permission, dated 9 December 2026 (Türkiye time), of one of the developers of DATES and authors of its method paper.");
-dts_add("hp_perm_3","Programın bakımı ve programla ilgili soruların yanıtlanması mozy70'in sorumluluğundadır. Sorularınızı ve hata bildirimlerinizi DATES yazarlarına değil mozy70'e iletin: programın GitHub deposundaki \"Issues\" bölümü (github.com/mozy70/DATES-by-mozy70).","Maintaining this program and answering questions about it are the responsibility of mozy70. Please send questions and bug reports to mozy70, not to the DATES authors: use the \"Issues\" section of the program's GitHub repository (github.com/mozy70/DATES-by-mozy70).");
+dts_add("hp_perm_3","Bu uygulamada çıkabilecek hatalar ve orijinal DATES v4010'dan farklar DATES'e ya da yazarlarına değil, bu uygulamaya ve geliştiricisine (mozy70) aittir. Sorularınızı ve hata bildirimlerinizi DATES yazarlarına değil mozy70'e iletin: programın GitHub deposundaki \"Issues\" bölümü (github.com/mozy70/DATES-by-mozy70).","Any errors in this implementation, and any differences from the original DATES v4010, belong to this implementation and its developer (mozy70), not to DATES or its authors. Please send questions and bug reports to mozy70, not to the DATES authors: use the \"Issues\" section of the program's GitHub repository (github.com/mozy70/DATES-by-mozy70).");
+dts_add("hp_perm_5","Bu ifadeler bir taahhüt ya da garanti değildir; program GNU GPL v3 ve lisansındaki ek şartlar (madde 7 (b), (c)) çerçevesinde, hiçbir garanti olmaksızın sunulur.","These statements are not an undertaking or a warranty; the program is provided under the GNU GPL v3 and the additional terms of its licence (section 7 (b), (c)), without any warranty.");
 dts_add("hp_perm_4","DATES'i geliştiren ve yayımlayan yazarlara teşekkür ederiz.","We thank the authors of DATES for developing and publishing the method.");
 dts_add("hp_use_title","Kullanım","How to use");
 dts_add("hp_run_h","Çalıştırma","Starting");
@@ -1481,7 +1482,7 @@ dts_tr("zh","test_note","测试版（%s）：这是为测试而发布的第一�
 dts_tr("zh","langs_own","各语言以其自身的名称列出。");
 dts_tr("zh","help_title","关于 DATES by mozy70");
 dts_tr("zh","help_what","DATES（Distribution of Ancestry Tracts of Evolutionary Signals）根据目标个体基因组中祖源协方差随遗传距离的衰减，估计两个源群体在多少代之前发生混合。");
-dts_tr("zh","help_engine","本程序使用与 DATES v4010 算法等价的 JavaScript 实现；无需安装，也不需要任何外部程序。该引擎已通过与原版 DATES v4010 的输出进行比较而得到检验。");
+dts_tr("zh","help_engine","本程序使用与 DATES v4010 算法等价的 JavaScript 实现；无需安装，也不需要任何外部程序。该引擎已由 mozy70 通过与原版 DATES v4010 的输出进行比较而得到检验。");
 dts_tr("zh","help_privacy","所有计算都在您的浏览器中进行；数据集文件不会离开您的计算机，也不会上传到任何服务器。");
 dts_tr("zh","help_ref","方法：Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("zh","info_title","版本与环境");
@@ -1789,9 +1790,10 @@ dts_tr("zh","ex_pngind","同时输出所有个体的图表（每个个体三张 
 dts_tr("zh","ex_pngset","在 PNG 上显示数据集名称");
 dts_tr("zh","ex_png_working","正在准备 PNG：%s / %s");
 dts_tr("zh","hp_perm_title","许可、责任与联系");
-dts_tr("zh","hp_perm_1","DATES by mozy70 是 DATES v4010 的一个独立的非官方实现。它不是 DATES 作者或其所属机构的产品，也不意味着他们的认可、支持或与本程序有任何关联。");
+dts_tr("zh","hp_perm_1","DATES by mozy70 是 DATES v4010 的一个独立的非官方实现。它不是 DATES 作者或其所属机构的产品，也不意味着他们的认可、支持或与本程序有任何关联。本文中的任何表述均不意味着 DATES 作者审查、测试或认可了本程序。");
 dts_tr("zh","hp_perm_2","本程序经 DATES 的开发者之一、同时也是其方法论文作者之一的许可发布，许可日期为 2026 年 12 月 9 日（土耳其时间）。");
-dts_tr("zh","hp_perm_3","本程序的维护以及有关本程序问题的答复由 mozy70 负责。请将问题和错误报告发送给 mozy70，而不是 DATES 的作者：请使用本程序 GitHub 仓库（github.com/mozy70/DATES-by-mozy70）的“Issues”版块。");
+dts_tr("zh","hp_perm_3","本实现中可能出现的错误以及与原版 DATES v4010 的差异，归于本实现及其开发者（mozy70），而非 DATES 或其作者。请将问题和错误报告发送给 mozy70，而不是 DATES 的作者：请使用本程序 GitHub 仓库（github.com/mozy70/DATES-by-mozy70）的“Issues”版块。");
+dts_tr("zh","hp_perm_5","以上表述既非承诺也非担保；本程序依照 GNU GPL v3 及其许可证的附加条款（第 7 条 (b)、(c)）提供，不附带任何担保。");
 dts_tr("zh","hp_perm_4","感谢 DATES 的作者开发并发表了这一方法。");
 dts_tr("zh","hp_use_title","使用方法");
 dts_tr("zh","hp_run_h","启动");
@@ -1944,7 +1946,7 @@ dts_tr("hi","test_note","परीक्षण संस्करण (%s): य�
 dts_tr("hi","langs_own","भाषाएँ अपने ही नाम से सूचीबद्ध हैं।");
 dts_tr("hi","help_title","DATES by mozy70 के बारे में");
 dts_tr("hi","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) लक्ष्य व्यक्तियों के जीनोम में वंश सहप्रसरण के आनुवंशिक दूरी के साथ घटने से यह अनुमान लगाता है कि दो स्रोत जनसंख्याएँ कितनी पीढ़ियाँ पहले मिली थीं।");
-dts_tr("hi","help_engine","यह प्रोग्राम DATES v4010 के एल्गोरिथ्म के समतुल्य JavaScript कार्यान्वयन का उपयोग करता है; न इंस्टॉलेशन चाहिए, न कोई बाहरी प्रोग्राम। इंजन को मूल DATES v4010 के आउटपुट से तुलना करके परखा गया है।");
+dts_tr("hi","help_engine","यह प्रोग्राम DATES v4010 के एल्गोरिथ्म के समतुल्य JavaScript कार्यान्वयन का उपयोग करता है; न इंस्टॉलेशन चाहिए, न कोई बाहरी प्रोग्राम। इंजन को mozy70 ने मूल DATES v4010 के आउटपुट से तुलना करके परखा है।");
 dts_tr("hi","help_privacy","सारी गणना आपके ब्राउज़र में होती है; डेटासेट की फ़ाइलें आपके कंप्यूटर से बाहर नहीं जातीं और किसी सर्वर पर अपलोड नहीं होतीं।");
 dts_tr("hi","help_ref","विधि: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("hi","info_title","संस्करण और परिवेश");
@@ -2252,9 +2254,10 @@ dts_tr("hi","ex_pngind","सभी व्यक्तियों के ग्�
 dts_tr("hi","ex_pngset","PNG पर डेटासेट का नाम दिखाएँ");
 dts_tr("hi","ex_png_working","PNG तैयार हो रहे हैं: %s / %s");
 dts_tr("hi","hp_perm_title","अनुमति, उत्तरदायित्व और संपर्क");
-dts_tr("hi","hp_perm_1","DATES by mozy70, DATES v4010 का एक स्वतंत्र, अनौपचारिक कार्यान्वयन है। यह DATES के लेखकों या उनकी संस्थाओं का उत्पाद नहीं है, और उनकी ओर से किसी समर्थन, सहायता या संबद्धता का संकेत नहीं देता।");
+dts_tr("hi","hp_perm_1","DATES by mozy70, DATES v4010 का एक स्वतंत्र, अनौपचारिक कार्यान्वयन है। यह DATES के लेखकों या उनकी संस्थाओं का उत्पाद नहीं है, और उनकी ओर से किसी समर्थन, सहायता या संबद्धता का संकेत नहीं देता। इस पाठ की किसी भी बात का यह अर्थ नहीं है कि DATES के लेखकों ने प्रोग्राम की समीक्षा, परीक्षण या अनुमोदन किया है।");
 dts_tr("hi","hp_perm_2","यह प्रोग्राम DATES के विकासकर्ताओं और उसकी विधि के शोधपत्र के लेखकों में से एक की 9 दिसंबर 2026 (तुर्किये समय) की अनुमति से प्रकाशित किया गया है।");
-dts_tr("hi","hp_perm_3","इस प्रोग्राम का रखरखाव और इससे जुड़े प्रश्नों के उत्तर देना mozy70 की ज़िम्मेदारी है। कृपया प्रश्न और त्रुटि रिपोर्ट DATES के लेखकों को नहीं, mozy70 को भेजें: प्रोग्राम के GitHub रिपॉज़िटरी (github.com/mozy70/DATES-by-mozy70) के “Issues” अनुभाग का उपयोग करें।");
+dts_tr("hi","hp_perm_3","इस कार्यान्वयन में संभावित त्रुटियाँ और मूल DATES v4010 से अंतर DATES या उसके लेखकों के नहीं, बल्कि इस कार्यान्वयन और इसके विकासकर्ता (mozy70) के हैं। कृपया प्रश्न और त्रुटि रिपोर्ट DATES के लेखकों को नहीं, mozy70 को भेजें: प्रोग्राम के GitHub रिपॉज़िटरी (github.com/mozy70/DATES-by-mozy70) के “Issues” अनुभाग का उपयोग करें।");
+dts_tr("hi","hp_perm_5","ये कथन कोई वचन या वारंटी नहीं हैं; प्रोग्राम GNU GPL v3 और उसके लाइसेंस की अतिरिक्त शर्तों (धारा 7 (b), (c)) के अंतर्गत, बिना किसी वारंटी के उपलब्ध कराया जाता है।");
 dts_tr("hi","hp_perm_4","हम इस विधि को विकसित और प्रकाशित करने के लिए DATES के लेखकों का धन्यवाद करते हैं।");
 dts_tr("hi","hp_use_title","उपयोग कैसे करें");
 dts_tr("hi","hp_run_h","शुरुआत");
@@ -2406,7 +2409,7 @@ dts_tr("es","lang_note","La interfaz está disponible en 15 idiomas; los archivo
 dts_tr("es","langs_own","Los idiomas se listan en su propio idioma.");
 dts_tr("es","help_title","Acerca de DATES by mozy70");
 dts_tr("es","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) estima hace cuántas generaciones se mezclaron dos poblaciones fuente, a partir de la disminución de la covarianza de ascendencia con la distancia genética en los genomas de los individuos objetivo.");
-dts_tr("es","help_engine","Este programa usa una implementación en JavaScript equivalente al algoritmo de DATES v4010; no requiere instalación ni ningún programa externo. El motor se ha probado comparándolo con las salidas del DATES v4010 original.");
+dts_tr("es","help_engine","Este programa usa una implementación en JavaScript equivalente al algoritmo de DATES v4010; no requiere instalación ni ningún programa externo. El motor ha sido probado por mozy70 comparándolo con las salidas del DATES v4010 original.");
 dts_tr("es","help_privacy","Todo el cálculo se realiza en su navegador; los archivos del conjunto de datos nunca salen de su ordenador y no se suben a ningún servidor.");
 dts_tr("es","help_ref","Método: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("es","info_title","Versión y entorno");
@@ -2699,9 +2702,10 @@ dts_tr("es","ex_pngind","También los gráficos de todos los individuos (tres PN
 dts_tr("es","ex_pngset","Mostrar el nombre del conjunto de datos en los PNG");
 dts_tr("es","ex_png_working","Preparando los PNG: %s de %s");
 dts_tr("es","hp_perm_title","Permiso, responsabilidad y contacto");
-dts_tr("es","hp_perm_1","DATES by mozy70 es una implementación independiente y no oficial de DATES v4010. No es un producto de los autores de DATES ni de sus instituciones, y no implica aval, apoyo ni vinculación por su parte.");
+dts_tr("es","hp_perm_1","DATES by mozy70 es una implementación independiente y no oficial de DATES v4010. No es un producto de los autores de DATES ni de sus instituciones, y no implica aval, apoyo ni vinculación por su parte. Nada de lo dicho en este texto significa que los autores de DATES hayan revisado, probado o aprobado el programa.");
 dts_tr("es","hp_perm_2","Este programa se publica con el permiso, de fecha 9 de diciembre de 2026 (hora de Turquía), de uno de los desarrolladores de DATES y autores del artículo de su método.");
-dts_tr("es","hp_perm_3","El mantenimiento de este programa y la respuesta a las preguntas sobre él son responsabilidad de mozy70. Envíe sus preguntas e informes de errores a mozy70, no a los autores de DATES: use la sección \"Issues\" del repositorio de GitHub del programa (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("es","hp_perm_3","Los posibles errores de esta implementación y sus diferencias con el DATES v4010 original corresponden a esta implementación y a su desarrollador (mozy70), no a DATES ni a sus autores. Envíe sus preguntas e informes de errores a mozy70, no a los autores de DATES: use la sección \"Issues\" del repositorio de GitHub del programa (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("es","hp_perm_5","Estas declaraciones no constituyen un compromiso ni una garantía; el programa se ofrece conforme a la GNU GPL v3 y a los términos adicionales de su licencia (sección 7 (b), (c)), sin ninguna garantía.");
 dts_tr("es","hp_perm_4","Agradecemos a los autores de DATES el desarrollo y la publicación del método.");
 dts_tr("es","hp_use_title","Cómo se usa");
 dts_tr("es","hp_run_h","Inicio");
@@ -2869,7 +2873,7 @@ dts_tr("fr","lang_note","L'interface est disponible en 15 langues ; les fichiers
 dts_tr("fr","langs_own","Les langues sont listées dans leur propre langue.");
 dts_tr("fr","help_title","À propos de DATES by mozy70");
 dts_tr("fr","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) estime il y a combien de générations deux populations sources se sont mélangées, à partir de la décroissance de la covariance d'ascendance avec la distance génétique dans les génomes des individus cibles.");
-dts_tr("fr","help_engine","Ce programme utilise une implémentation JavaScript équivalente à l'algorithme de DATES v4010 ; aucune installation ni aucun programme externe n'est nécessaire. Le moteur a été testé par comparaison avec les sorties du DATES v4010 d'origine.");
+dts_tr("fr","help_engine","Ce programme utilise une implémentation JavaScript équivalente à l'algorithme de DATES v4010 ; aucune installation ni aucun programme externe n'est nécessaire. Le moteur a été testé par mozy70 par comparaison avec les sorties du DATES v4010 d'origine.");
 dts_tr("fr","help_privacy","Tout le calcul se fait dans votre navigateur ; les fichiers du jeu de données ne quittent jamais votre ordinateur et ne sont envoyés à aucun serveur.");
 dts_tr("fr","help_ref","Méthode : Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("fr","info_title","Version et environnement");
@@ -3162,9 +3166,10 @@ dts_tr("fr","ex_pngind","Également les graphiques de tous les individus (trois 
 dts_tr("fr","ex_pngset","Afficher le nom du jeu de données sur les PNG");
 dts_tr("fr","ex_png_working","Préparation des PNG : %s sur %s");
 dts_tr("fr","hp_perm_title","Autorisation, responsabilité et contact");
-dts_tr("fr","hp_perm_1","DATES by mozy70 est une implémentation indépendante et non officielle de DATES v4010. Ce n'est pas un produit des auteurs de DATES ni de leurs institutions, et il n'implique de leur part ni approbation, ni soutien, ni affiliation.");
+dts_tr("fr","hp_perm_1","DATES by mozy70 est une implémentation indépendante et non officielle de DATES v4010. Ce n'est pas un produit des auteurs de DATES ni de leurs institutions, et il n'implique de leur part ni approbation, ni soutien, ni affiliation. Rien dans ce texte ne signifie que les auteurs de DATES ont examiné, testé ou approuvé le programme.");
 dts_tr("fr","hp_perm_2","Ce programme est publié avec l'autorisation, datée du 9 décembre 2026 (heure de Turquie), de l'un des développeurs de DATES et auteurs de l'article décrivant sa méthode.");
-dts_tr("fr","hp_perm_3","La maintenance de ce programme et les réponses aux questions le concernant relèvent de la responsabilité de mozy70. Veuillez adresser vos questions et vos rapports de bogues à mozy70, et non aux auteurs de DATES : utilisez la section \"Issues\" du dépôt GitHub du programme (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("fr","hp_perm_3","Les éventuelles erreurs de cette implémentation et ses différences avec le DATES v4010 d'origine relèvent de cette implémentation et de son développeur (mozy70), et non de DATES ni de ses auteurs. Veuillez adresser vos questions et vos rapports de bogues à mozy70, et non aux auteurs de DATES : utilisez la section \"Issues\" du dépôt GitHub du programme (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("fr","hp_perm_5","Ces déclarations ne constituent ni un engagement ni une garantie ; le programme est fourni selon la GNU GPL v3 et les conditions supplémentaires de sa licence (section 7 (b), (c)), sans aucune garantie.");
 dts_tr("fr","hp_perm_4","Nous remercions les auteurs de DATES d'avoir développé et publié la méthode.");
 dts_tr("fr","hp_use_title","Mode d'emploi");
 dts_tr("fr","hp_run_h","Démarrage");
@@ -3333,7 +3338,7 @@ dts_tr("ar","test_note","نسخة تجريبية (%s): نُشر هذا الإص�
 dts_tr("ar","langs_own","تُعرض اللغات بأسمائها في لغاتها.");
 dts_tr("ar","help_title","حول DATES by mozy70");
 dts_tr("ar","help_what","يقدّر DATES ‏(Distribution of Ancestry Tracts of Evolutionary Signals) عدد الأجيال التي مضت منذ اختلاط مجموعتين مصدريتين، وذلك من تناقص تغاير الأصول مع المسافة الوراثية في جينومات الأفراد الهدف.");
-dts_tr("ar","help_engine","يستخدم هذا البرنامج تنفيذًا بلغة JavaScript مكافئًا لخوارزمية DATES v4010؛ ولا يحتاج إلى تثبيت ولا إلى أي برنامج خارجي. اختُبر المحرك بالمقارنة مع مخرجات DATES v4010 الأصلي.");
+dts_tr("ar","help_engine","يستخدم هذا البرنامج تنفيذًا بلغة JavaScript مكافئًا لخوارزمية DATES v4010؛ ولا يحتاج إلى تثبيت ولا إلى أي برنامج خارجي. واختبر mozy70 المحرك بالمقارنة مع مخرجات DATES v4010 الأصلي.");
 dts_tr("ar","help_privacy","تجري جميع الحسابات داخل متصفحك؛ ولا تغادر ملفات مجموعة البيانات حاسوبك ولا تُرفع إلى أي خادم.");
 dts_tr("ar","help_ref","الطريقة: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("ar","info_title","الإصدار والبيئة");
@@ -3641,9 +3646,10 @@ dts_tr("ar","ex_pngind","رسوم جميع الأفراد أيضًا (ثلاثة
 dts_tr("ar","ex_pngset","إظهار اسم مجموعة البيانات على ملفات PNG");
 dts_tr("ar","ex_png_working","جارٍ تحضير ملفات PNG: %s من %s");
 dts_tr("ar","hp_perm_title","الإذن والمسؤولية والتواصل");
-dts_tr("ar","hp_perm_1","DATES by mozy70 تنفيذ مستقل وغير رسمي لـ DATES v4010. ليس منتجًا لمؤلفي DATES ولا لمؤسساتهم، ولا يوحي بأي تأييد أو دعم أو ارتباط من جانبهم.");
+dts_tr("ar","hp_perm_1","DATES by mozy70 تنفيذ مستقل وغير رسمي لـ DATES v4010. ليس منتجًا لمؤلفي DATES ولا لمؤسساتهم، ولا يوحي بأي تأييد أو دعم أو ارتباط من جانبهم. لا يعني أي شيء في هذا النص أن مؤلفي DATES قد راجعوا البرنامج أو اختبروه أو وافقوا عليه.");
 dts_tr("ar","hp_perm_2","يُنشر هذا البرنامج بإذن مؤرخ في 9 ديسمبر 2026 (بتوقيت تركيا) من أحد مطوّري DATES ومؤلفي ورقة طريقته.");
-dts_tr("ar","hp_perm_3","صيانة هذا البرنامج والإجابة عن الأسئلة المتعلقة به من مسؤولية mozy70. يُرجى إرسال الأسئلة وبلاغات الأخطاء إلى mozy70 لا إلى مؤلفي DATES: استخدم قسم «Issues» في مستودع البرنامج على GitHub ‏(github.com/mozy70/DATES-by-mozy70).");
+dts_tr("ar","hp_perm_3","الأخطاء التي قد تظهر في هذا التنفيذ والفروق عن DATES v4010 الأصلي تعود إلى هذا التنفيذ ومطوّره (mozy70)، لا إلى DATES ولا إلى مؤلفيه. يُرجى إرسال الأسئلة وبلاغات الأخطاء إلى mozy70 لا إلى مؤلفي DATES: استخدم قسم «Issues» في مستودع البرنامج على GitHub ‏(github.com/mozy70/DATES-by-mozy70).");
+dts_tr("ar","hp_perm_5","هذه العبارات ليست تعهدًا ولا ضمانًا؛ ويُقدَّم البرنامج بموجب GNU GPL v3 والشروط الإضافية لترخيصه (المادة 7 (b)، (c)) من دون أي ضمان.");
 dts_tr("ar","hp_perm_4","نشكر مؤلفي DATES على تطوير الطريقة ونشرها.");
 dts_tr("ar","hp_use_title","طريقة الاستخدام");
 dts_tr("ar","hp_run_h","البدء");
@@ -3796,7 +3802,7 @@ dts_tr("bn","test_note","পরীক্ষামূলক সংস্করণ
 dts_tr("bn","langs_own","ভাষাগুলো নিজ নিজ নামে তালিকাভুক্ত।");
 dts_tr("bn","help_title","DATES by mozy70 সম্পর্কে");
 dts_tr("bn","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) লক্ষ্য ব্যক্তিদের জিনোমে জিনগত দূরত্বের সঙ্গে বংশধারার সহভেদাঙ্কের ক্ষয় থেকে অনুমান করে দুটি উৎস জনগোষ্ঠী কত প্রজন্ম আগে মিশেছিল।");
-dts_tr("bn","help_engine","এই প্রোগ্রাম DATES v4010 অ্যালগরিদমের সমতুল্য একটি JavaScript বাস্তবায়ন ব্যবহার করে; ইনস্টল করা বা বাইরের কোনো প্রোগ্রাম লাগে না। ইঞ্জিনটি মূল DATES v4010-এর আউটপুটের সঙ্গে তুলনা করে পরীক্ষা করা হয়েছে।");
+dts_tr("bn","help_engine","এই প্রোগ্রাম DATES v4010 অ্যালগরিদমের সমতুল্য একটি JavaScript বাস্তবায়ন ব্যবহার করে; ইনস্টল করা বা বাইরের কোনো প্রোগ্রাম লাগে না। mozy70 ইঞ্জিনটি মূল DATES v4010-এর আউটপুটের সঙ্গে তুলনা করে পরীক্ষা করেছে।");
 dts_tr("bn","help_privacy","সব গণনা আপনার ব্রাউজারেই হয়; ডেটাসেটের ফাইল আপনার কম্পিউটারের বাইরে যায় না এবং কোনো সার্ভারে আপলোড হয় না।");
 dts_tr("bn","help_ref","পদ্ধতি: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("bn","info_title","সংস্করণ ও পরিবেশ");
@@ -4104,9 +4110,10 @@ dts_tr("bn","ex_pngind","সব ব্যক্তির গ্রাফও (প
 dts_tr("bn","ex_pngset","PNG-তে ডেটাসেটের নাম দেখান");
 dts_tr("bn","ex_png_working","PNG তৈরি হচ্ছে: %s / %s");
 dts_tr("bn","hp_perm_title","অনুমতি, দায়িত্ব ও যোগাযোগ");
-dts_tr("bn","hp_perm_1","DATES by mozy70 হলো DATES v4010-এর একটি স্বাধীন, অনানুষ্ঠানিক বাস্তবায়ন। এটি DATES-এর লেখকদের বা তাঁদের প্রতিষ্ঠানের পণ্য নয়, এবং তাঁদের পক্ষ থেকে কোনো অনুমোদন, সহায়তা বা সম্পৃক্ততা বোঝায় না।");
+dts_tr("bn","hp_perm_1","DATES by mozy70 হলো DATES v4010-এর একটি স্বাধীন, অনানুষ্ঠানিক বাস্তবায়ন। এটি DATES-এর লেখকদের বা তাঁদের প্রতিষ্ঠানের পণ্য নয়, এবং তাঁদের পক্ষ থেকে কোনো অনুমোদন, সহায়তা বা সম্পৃক্ততা বোঝায় না। এই লেখার কোনো কিছুই বোঝায় না যে DATES-এর লেখকেরা প্রোগ্রামটি পর্যালোচনা, পরীক্ষা বা অনুমোদন করেছেন।");
 dts_tr("bn","hp_perm_2","এই প্রোগ্রামটি DATES-এর বিকাশকারী ও এর পদ্ধতির গবেষণাপত্রের লেখকদের একজনের 9 ডিসেম্বর 2026 তারিখের (তুরস্কের সময়) অনুমতি নিয়ে প্রকাশিত।");
-dts_tr("bn","hp_perm_3","এই প্রোগ্রামের রক্ষণাবেক্ষণ এবং এ-সংক্রান্ত প্রশ্নের উত্তর দেওয়া mozy70-এর দায়িত্ব। অনুগ্রহ করে প্রশ্ন ও ত্রুটির প্রতিবেদন DATES-এর লেখকদের নয়, mozy70-কে পাঠান: প্রোগ্রামের GitHub রিপোজিটরির (github.com/mozy70/DATES-by-mozy70) “Issues” অংশ ব্যবহার করুন।");
+dts_tr("bn","hp_perm_3","এই বাস্তবায়নে সম্ভাব্য ত্রুটি এবং মূল DATES v4010 থেকে পার্থক্য DATES বা এর লেখকদের নয়, বরং এই বাস্তবায়ন ও এর বিকাশকারীর (mozy70)। অনুগ্রহ করে প্রশ্ন ও ত্রুটির প্রতিবেদন DATES-এর লেখকদের নয়, mozy70-কে পাঠান: প্রোগ্রামের GitHub রিপোজিটরির (github.com/mozy70/DATES-by-mozy70) “Issues” অংশ ব্যবহার করুন।");
+dts_tr("bn","hp_perm_5","এই বক্তব্যগুলো কোনো অঙ্গীকার বা ওয়ারেন্টি নয়; প্রোগ্রামটি GNU GPL v3 এবং এর লাইসেন্সের অতিরিক্ত শর্তাবলি (ধারা 7 (b), (c)) অনুযায়ী, কোনো ওয়ারেন্টি ছাড়াই দেওয়া হয়।");
 dts_tr("bn","hp_perm_4","পদ্ধতিটি তৈরি ও প্রকাশ করার জন্য আমরা DATES-এর লেখকদের ধন্যবাদ জানাই।");
 dts_tr("bn","hp_use_title","কীভাবে ব্যবহার করবেন");
 dts_tr("bn","hp_run_h","শুরু");
@@ -4258,7 +4265,7 @@ dts_tr("pt","lang_note","A interface está disponível em 15 idiomas; os arquivo
 dts_tr("pt","langs_own","Os idiomas são listados em seu próprio idioma.");
 dts_tr("pt","help_title","Sobre o DATES by mozy70");
 dts_tr("pt","help_what","O DATES (Distribution of Ancestry Tracts of Evolutionary Signals) estima há quantas gerações duas populações-fonte se misturaram, a partir do decaimento da covariância de ancestralidade com a distância genética nos genomas dos indivíduos-alvo.");
-dts_tr("pt","help_engine","Este programa usa uma implementação em JavaScript equivalente ao algoritmo do DATES v4010; não é necessária nenhuma instalação nem programa externo. O motor foi testado por comparação com as saídas do DATES v4010 original.");
+dts_tr("pt","help_engine","Este programa usa uma implementação em JavaScript equivalente ao algoritmo do DATES v4010; não é necessária nenhuma instalação nem programa externo. O motor foi testado por mozy70 por comparação com as saídas do DATES v4010 original.");
 dts_tr("pt","help_privacy","Todo o cálculo acontece no seu navegador; os arquivos do conjunto de dados nunca saem do seu computador e não são enviados a nenhum servidor.");
 dts_tr("pt","help_ref","Método: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("pt","info_title","Versão e ambiente");
@@ -4551,9 +4558,10 @@ dts_tr("pt","ex_pngind","Também os gráficos de todos os indivíduos (três PNG
 dts_tr("pt","ex_pngset","Mostrar o nome do conjunto de dados nos PNGs");
 dts_tr("pt","ex_png_working","Preparando os PNGs: %s de %s");
 dts_tr("pt","hp_perm_title","Permissão, responsabilidade e contato");
-dts_tr("pt","hp_perm_1","O DATES by mozy70 é uma implementação independente e não oficial do DATES v4010. Não é um produto dos autores do DATES nem de suas instituições, e não implica endosso, apoio ou vínculo por parte deles.");
+dts_tr("pt","hp_perm_1","O DATES by mozy70 é uma implementação independente e não oficial do DATES v4010. Não é um produto dos autores do DATES nem de suas instituições, e não implica endosso, apoio ou vínculo por parte deles. Nada neste texto significa que os autores do DATES revisaram, testaram ou aprovaram o programa.");
 dts_tr("pt","hp_perm_2","Este programa é publicado com a permissão, datada de 9 de dezembro de 2026 (horário da Turquia), de um dos desenvolvedores do DATES e autores do artigo do seu método.");
-dts_tr("pt","hp_perm_3","A manutenção deste programa e as respostas às perguntas sobre ele são responsabilidade de mozy70. Envie suas perguntas e relatos de erros a mozy70, não aos autores do DATES: use a seção \"Issues\" do repositório do programa no GitHub (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("pt","hp_perm_3","Eventuais erros desta implementação e suas diferenças em relação ao DATES v4010 original pertencem a esta implementação e ao seu desenvolvedor (mozy70), não ao DATES nem aos seus autores. Envie suas perguntas e relatos de erros a mozy70, não aos autores do DATES: use a seção \"Issues\" do repositório do programa no GitHub (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("pt","hp_perm_5","Estas declarações não constituem um compromisso nem uma garantia; o programa é fornecido nos termos da GNU GPL v3 e dos termos adicionais de sua licença (seção 7 (b), (c)), sem nenhuma garantia.");
 dts_tr("pt","hp_perm_4","Agradecemos aos autores do DATES pelo desenvolvimento e pela publicação do método.");
 dts_tr("pt","hp_use_title","Como usar");
 dts_tr("pt","hp_run_h","Início");
@@ -4721,7 +4729,7 @@ dts_tr("ru","lang_note","Интерфейс доступен на 15 языка�
 dts_tr("ru","langs_own","Языки перечислены на своём языке.");
 dts_tr("ru","help_title","О программе DATES by mozy70");
 dts_tr("ru","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) оценивает, сколько поколений назад смешались две популяции-источника, по убыванию ковариации происхождения с генетическим расстоянием в геномах целевых индивидов.");
-dts_tr("ru","help_engine","Программа использует реализацию на JavaScript, эквивалентную алгоритму DATES v4010; установка и внешние программы не требуются. Вычислительное ядро проверено сравнением с выходными данными исходной программы DATES v4010.");
+dts_tr("ru","help_engine","Программа использует реализацию на JavaScript, эквивалентную алгоритму DATES v4010; установка и внешние программы не требуются. Вычислительное ядро проверено mozy70 сравнением с выходными данными исходной программы DATES v4010.");
 dts_tr("ru","help_privacy","Все вычисления выполняются в вашем браузере; файлы набора данных не покидают ваш компьютер и не загружаются ни на какой сервер.");
 dts_tr("ru","help_ref","Метод: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("ru","info_title","Версия и среда");
@@ -5014,9 +5022,10 @@ dts_tr("ru","ex_pngind","Также графики всех индивидов (
 dts_tr("ru","ex_pngset","Показывать название набора данных на PNG");
 dts_tr("ru","ex_png_working","Подготовка PNG: %s из %s");
 dts_tr("ru","hp_perm_title","Разрешение, ответственность и связь");
-dts_tr("ru","hp_perm_1","DATES by mozy70 — независимая, неофициальная реализация DATES v4010. Она не является продуктом авторов DATES или их организаций и не означает одобрения, поддержки или какой-либо связи с их стороны.");
+dts_tr("ru","hp_perm_1","DATES by mozy70 — независимая, неофициальная реализация DATES v4010. Она не является продуктом авторов DATES или их организаций и не означает одобрения, поддержки или какой-либо связи с их стороны. Ничто в этом тексте не означает, что авторы DATES проверяли, тестировали или одобряли программу.");
 dts_tr("ru","hp_perm_2","Программа публикуется с разрешения от 9 декабря 2026 года (по времени Турции), данного одним из разработчиков DATES и авторов статьи о его методе.");
-dts_tr("ru","hp_perm_3","За сопровождение этой программы и ответы на вопросы о ней отвечает mozy70. Вопросы и сообщения об ошибках направляйте mozy70, а не авторам DATES: используйте раздел \"Issues\" репозитория программы на GitHub (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("ru","hp_perm_3","Возможные ошибки этой реализации и её отличия от исходной программы DATES v4010 относятся к этой реализации и её разработчику (mozy70), а не к DATES или его авторам. Вопросы и сообщения об ошибках направляйте mozy70, а не авторам DATES: используйте раздел \"Issues\" репозитория программы на GitHub (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("ru","hp_perm_5","Эти утверждения не являются обязательством или гарантией; программа предоставляется на условиях GNU GPL v3 и дополнительных условий её лицензии (раздел 7 (b), (c)) без каких-либо гарантий.");
 dts_tr("ru","hp_perm_4","Мы благодарим авторов DATES за разработку и публикацию метода.");
 dts_tr("ru","hp_use_title","Как пользоваться");
 dts_tr("ru","hp_run_h","Запуск");
@@ -5185,7 +5194,7 @@ dts_tr("ur","test_note","آزمائشی ورژن (%s): یہ پہلا اجرا آ
 dts_tr("ur","langs_own","زبانیں اپنے ہی نام سے درج ہیں۔");
 dts_tr("ur","help_title","DATES by mozy70 کے بارے میں");
 dts_tr("ur","help_what","DATES ‏(Distribution of Ancestry Tracts of Evolutionary Signals) ہدف افراد کے جینوم میں نسبی ہم تغیّر کے جینیاتی فاصلے کے ساتھ گھٹنے سے یہ اندازہ لگاتا ہے کہ دو ماخذ آبادیاں کتنی نسلیں پہلے آپس میں ملیں۔");
-dts_tr("ur","help_engine","یہ پروگرام DATES v4010 کے الگورتھم کے مساوی JavaScript نفاذ استعمال کرتا ہے؛ نہ تنصیب درکار ہے نہ کوئی بیرونی پروگرام۔ انجن کو اصل DATES v4010 کے آؤٹ پٹ سے موازنہ کر کے آزمایا گیا ہے۔");
+dts_tr("ur","help_engine","یہ پروگرام DATES v4010 کے الگورتھم کے مساوی JavaScript نفاذ استعمال کرتا ہے؛ نہ تنصیب درکار ہے نہ کوئی بیرونی پروگرام۔ انجن کو mozy70 نے اصل DATES v4010 کے آؤٹ پٹ سے موازنہ کر کے آزمایا ہے۔");
 dts_tr("ur","help_privacy","تمام حساب آپ کے براؤزر میں ہوتا ہے؛ ڈیٹا سیٹ کی فائلیں آپ کے کمپیوٹر سے باہر نہیں جاتیں اور کسی سرور پر اپ لوڈ نہیں ہوتیں۔");
 dts_tr("ur","help_ref","طریقہ: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("ur","info_title","ورژن اور ماحول");
@@ -5493,9 +5502,10 @@ dts_tr("ur","ex_pngind","تمام افراد کے گراف بھی (ہر فرد �
 dts_tr("ur","ex_pngset","PNG پر ڈیٹا سیٹ کا نام دکھائیں");
 dts_tr("ur","ex_png_working","PNG تیار کیے جا رہے ہیں: %s از %s");
 dts_tr("ur","hp_perm_title","اجازت، ذمہ داری اور رابطہ");
-dts_tr("ur","hp_perm_1","DATES by mozy70 دراصل DATES v4010 کا ایک آزاد، غیر سرکاری نفاذ ہے۔ یہ DATES کے مصنفین یا ان کے اداروں کی مصنوعہ نہیں، اور ان کی جانب سے کسی توثیق، معاونت یا وابستگی کا مفہوم نہیں رکھتا۔");
+dts_tr("ur","hp_perm_1","DATES by mozy70 دراصل DATES v4010 کا ایک آزاد، غیر سرکاری نفاذ ہے۔ یہ DATES کے مصنفین یا ان کے اداروں کی مصنوعہ نہیں، اور ان کی جانب سے کسی توثیق، معاونت یا وابستگی کا مفہوم نہیں رکھتا۔ اس متن کی کسی بات کا یہ مطلب نہیں کہ DATES کے مصنفین نے پروگرام کا جائزہ لیا، اسے آزمایا یا منظور کیا ہے۔");
 dts_tr("ur","hp_perm_2","یہ پروگرام DATES کے تیار کنندگان اور اس کے طریقے کے مقالے کے مصنفین میں سے ایک کی 9 دسمبر 2026 (ترکی کے وقت کے مطابق) کی اجازت سے شائع کیا گیا ہے۔");
-dts_tr("ur","hp_perm_3","اس پروگرام کی دیکھ بھال اور اس سے متعلق سوالات کے جواب mozy70 کی ذمہ داری ہیں۔ براہِ کرم سوالات اور خرابیوں کی اطلاعات DATES کے مصنفین کو نہیں بلکہ mozy70 کو بھیجیں: پروگرام کے GitHub ذخیرے (github.com/mozy70/DATES-by-mozy70) کا «Issues» حصہ استعمال کریں۔");
+dts_tr("ur","hp_perm_3","اس نفاذ میں ممکنہ غلطیاں اور اصل DATES v4010 سے فرق DATES یا اس کے مصنفین کے نہیں بلکہ اس نفاذ اور اس کے تیار کنندہ (mozy70) کے ہیں۔ براہِ کرم سوالات اور خرابیوں کی اطلاعات DATES کے مصنفین کو نہیں بلکہ mozy70 کو بھیجیں: پروگرام کے GitHub ذخیرے (github.com/mozy70/DATES-by-mozy70) کا «Issues» حصہ استعمال کریں۔");
+dts_tr("ur","hp_perm_5","یہ بیانات کوئی عہد یا ضمانت نہیں؛ پروگرام GNU GPL v3 اور اس کے لائسنس کی اضافی شرائط (دفعہ 7 (b)، (c)) کے تحت، بغیر کسی ضمانت کے فراہم کیا جاتا ہے۔");
 dts_tr("ur","hp_perm_4","ہم DATES کے مصنفین کا طریقہ تیار کرنے اور شائع کرنے پر شکریہ ادا کرتے ہیں۔");
 dts_tr("ur","hp_use_title","استعمال کا طریقہ");
 dts_tr("ur","hp_run_h","آغاز");
@@ -5647,7 +5657,7 @@ dts_tr("de","lang_note","Die Oberfläche ist in 15 Sprachen verfügbar; die Ausg
 dts_tr("de","langs_own","Die Sprachen sind in ihrer eigenen Sprache aufgeführt.");
 dts_tr("de","help_title","Über DATES by mozy70");
 dts_tr("de","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) schätzt, vor wie vielen Generationen sich zwei Quellpopulationen vermischt haben, und zwar aus dem Abfall der Abstammungskovarianz mit der genetischen Distanz in den Genomen der Zielindividuen.");
-dts_tr("de","help_engine","Dieses Programm verwendet eine JavaScript-Implementierung, die dem Algorithmus von DATES v4010 gleichwertig ist; es ist keine Installation und kein externes Programm erforderlich. Die Rechenkomponente wurde durch Vergleich mit den Ausgaben des ursprünglichen DATES v4010 getestet.");
+dts_tr("de","help_engine","Dieses Programm verwendet eine JavaScript-Implementierung, die dem Algorithmus von DATES v4010 gleichwertig ist; es ist keine Installation und kein externes Programm erforderlich. Die Rechenkomponente wurde von mozy70 durch Vergleich mit den Ausgaben des ursprünglichen DATES v4010 getestet.");
 dts_tr("de","help_privacy","Die gesamte Berechnung findet in Ihrem Browser statt; die Datensatzdateien verlassen Ihren Computer nie und werden auf keinen Server hochgeladen.");
 dts_tr("de","help_ref","Methode: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("de","info_title","Version und Umgebung");
@@ -5940,9 +5950,10 @@ dts_tr("de","ex_pngind","Auch die Diagramme aller Individuen (drei PNGs je Indiv
 dts_tr("de","ex_pngset","Datensatznamen auf den PNGs anzeigen");
 dts_tr("de","ex_png_working","PNGs werden vorbereitet: %s von %s");
 dts_tr("de","hp_perm_title","Erlaubnis, Verantwortung und Kontakt");
-dts_tr("de","hp_perm_1","DATES by mozy70 ist eine unabhängige, inoffizielle Implementierung von DATES v4010. Es ist kein Produkt der DATES-Autoren oder ihrer Institutionen und bedeutet keine Billigung, Unterstützung oder Verbindung von deren Seite.");
+dts_tr("de","hp_perm_1","DATES by mozy70 ist eine unabhängige, inoffizielle Implementierung von DATES v4010. Es ist kein Produkt der DATES-Autoren oder ihrer Institutionen und bedeutet keine Billigung, Unterstützung oder Verbindung von deren Seite. Nichts in diesem Text bedeutet, dass die DATES-Autoren das Programm geprüft, getestet oder gebilligt haben.");
 dts_tr("de","hp_perm_2","Dieses Programm wird mit der Erlaubnis vom 9. Dezember 2026 (türkische Zeit) eines der Entwickler von DATES und Autoren des zugehörigen Methodenartikels veröffentlicht.");
-dts_tr("de","hp_perm_3","Die Pflege dieses Programms und die Beantwortung von Fragen dazu liegen in der Verantwortung von mozy70. Bitte richten Sie Fragen und Fehlermeldungen an mozy70, nicht an die DATES-Autoren: Verwenden Sie den Bereich \"Issues\" des GitHub-Repositorys des Programms (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("de","hp_perm_3","Etwaige Fehler dieser Implementierung und Abweichungen vom ursprünglichen DATES v4010 gehen auf diese Implementierung und ihren Entwickler (mozy70) zurück, nicht auf DATES oder seine Autoren. Bitte richten Sie Fragen und Fehlermeldungen an mozy70, nicht an die DATES-Autoren: Verwenden Sie den Bereich \"Issues\" des GitHub-Repositorys des Programms (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("de","hp_perm_5","Diese Aussagen sind weder eine Zusicherung noch eine Gewährleistung; das Programm wird unter der GNU GPL v3 und den zusätzlichen Bedingungen seiner Lizenz (Abschnitt 7 (b), (c)) ohne jede Gewährleistung bereitgestellt.");
 dts_tr("de","hp_perm_4","Wir danken den Autoren von DATES für die Entwicklung und Veröffentlichung der Methode.");
 dts_tr("de","hp_use_title","Verwendung");
 dts_tr("de","hp_run_h","Starten");
@@ -6111,7 +6122,7 @@ dts_tr("ja","test_note","テスト版（%s）：この最初のリリースは�
 dts_tr("ja","langs_own","各言語はその言語自身の名称で表示されます。");
 dts_tr("ja","help_title","DATES by mozy70 について");
 dts_tr("ja","help_what","DATES（Distribution of Ancestry Tracts of Evolutionary Signals）は、ターゲット個体のゲノムにおける祖先共分散が遺伝距離とともに減衰する様子から、二つのソース集団が何世代前に混合したかを推定します。");
-dts_tr("ja","help_engine","このプログラムは DATES v4010 のアルゴリズムと等価な JavaScript 実装を使用します。インストールも外部プログラムも不要です。エンジンはオリジナルの DATES v4010 の出力との比較によってテストされています。");
+dts_tr("ja","help_engine","このプログラムは DATES v4010 のアルゴリズムと等価な JavaScript 実装を使用します。インストールも外部プログラムも不要です。エンジンは mozy70 により、オリジナルの DATES v4010 の出力との比較によってテストされています。");
 dts_tr("ja","help_privacy","すべての計算はお使いのブラウザ内で行われます。データセットのファイルがコンピューターの外に出ることはなく、いかなるサーバーにもアップロードされません。");
 dts_tr("ja","help_ref","方法：Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("ja","info_title","バージョンと環境");
@@ -6419,9 +6430,10 @@ dts_tr("ja","ex_pngind","すべての個体のグラフも出力（個体ごと�
 dts_tr("ja","ex_pngset","PNG にデータセット名を表示");
 dts_tr("ja","ex_png_working","PNG を準備中：%s / %s");
 dts_tr("ja","hp_perm_title","許可、責任、連絡先");
-dts_tr("ja","hp_perm_1","DATES by mozy70 は DATES v4010 の独立した非公式の実装です。DATES の著者やその所属機関の製品ではなく、彼らによる承認、支援、または関係を示すものではありません。");
+dts_tr("ja","hp_perm_1","DATES by mozy70 は DATES v4010 の独立した非公式の実装です。DATES の著者やその所属機関の製品ではなく、彼らによる承認、支援、または関係を示すものではありません。この文書のいかなる記述も、DATES の著者がこのプログラムを審査、テスト、または承認したことを意味するものではありません。");
 dts_tr("ja","hp_perm_2","このプログラムは、DATES の開発者の一人であり方法論文の著者の一人でもある方の、2026 年 12 月 9 日付（トルコ時間）の許可を得て公開されています。");
-dts_tr("ja","hp_perm_3","このプログラムの保守と、プログラムに関する質問への回答は mozy70 の責任です。質問やバグ報告は DATES の著者ではなく mozy70 にお送りください：プログラムの GitHub リポジトリ（github.com/mozy70/DATES-by-mozy70）の「Issues」セクションをご利用ください。");
+dts_tr("ja","hp_perm_3","この実装で生じうる誤りや、オリジナルの DATES v4010 との違いは、DATES やその著者ではなく、この実装とその開発者（mozy70）に帰するものです。質問やバグ報告は DATES の著者ではなく mozy70 にお送りください：プログラムの GitHub リポジトリ（github.com/mozy70/DATES-by-mozy70）の「Issues」セクションをご利用ください。");
+dts_tr("ja","hp_perm_5","これらの記述は約束でも保証でもありません。このプログラムは GNU GPL v3 およびそのライセンスの追加条項（第 7 条 (b)、(c)）に基づき、一切の保証なしに提供されます。");
 dts_tr("ja","hp_perm_4","この方法を開発し公表された DATES の著者に感謝します。");
 dts_tr("ja","hp_use_title","使い方");
 dts_tr("ja","hp_run_h","起動");
@@ -6574,7 +6586,7 @@ dts_tr("ko","test_note","테스트 버전(%s): 이 첫 번째 릴리스는 테�
 dts_tr("ko","langs_own","각 언어는 해당 언어의 이름으로 표시됩니다.");
 dts_tr("ko","help_title","DATES by mozy70 정보");
 dts_tr("ko","help_what","DATES(Distribution of Ancestry Tracts of Evolutionary Signals)는 대상 개체의 유전체에서 조상 공분산이 유전 거리에 따라 감소하는 양상으로부터 두 소스 집단이 몇 세대 전에 혼합되었는지를 추정합니다.");
-dts_tr("ko","help_engine","이 프로그램은 DATES v4010 알고리즘과 동등한 JavaScript 구현을 사용합니다. 설치나 외부 프로그램이 필요하지 않습니다. 엔진은 원본 DATES v4010의 출력과 비교하여 테스트되었습니다.");
+dts_tr("ko","help_engine","이 프로그램은 DATES v4010 알고리즘과 동등한 JavaScript 구현을 사용합니다. 설치나 외부 프로그램이 필요하지 않습니다. 엔진은 mozy70이 원본 DATES v4010의 출력과 비교하여 테스트했습니다.");
 dts_tr("ko","help_privacy","모든 계산은 브라우저 안에서 이루어집니다. 데이터셋 파일은 컴퓨터 밖으로 나가지 않으며 어떤 서버에도 업로드되지 않습니다.");
 dts_tr("ko","help_ref","방법: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("ko","info_title","버전 및 환경");
@@ -6882,9 +6894,10 @@ dts_tr("ko","ex_pngind","모든 개체의 그래프도 포함 (개체당 PNG 세
 dts_tr("ko","ex_pngset","PNG에 데이터셋 이름 표시");
 dts_tr("ko","ex_png_working","PNG 준비 중: %s / %s");
 dts_tr("ko","hp_perm_title","허가, 책임 및 연락처");
-dts_tr("ko","hp_perm_1","DATES by mozy70은 DATES v4010의 독립적인 비공식 구현입니다. DATES 저자나 그 소속 기관의 제품이 아니며, 그들의 승인, 지원 또는 관련성을 의미하지 않습니다.");
+dts_tr("ko","hp_perm_1","DATES by mozy70은 DATES v4010의 독립적인 비공식 구현입니다. DATES 저자나 그 소속 기관의 제품이 아니며, 그들의 승인, 지원 또는 관련성을 의미하지 않습니다. 이 글의 어떤 내용도 DATES 저자들이 이 프로그램을 검토, 테스트 또는 승인했다는 뜻이 아닙니다.");
 dts_tr("ko","hp_perm_2","이 프로그램은 DATES의 개발자 중 한 명이자 방법 논문의 저자 중 한 명의 2026년 12월 9일(튀르키예 시간) 자 허가를 받아 공개됩니다.");
-dts_tr("ko","hp_perm_3","이 프로그램의 유지 관리와 프로그램에 관한 질문에 답하는 일은 mozy70의 책임입니다. 질문과 버그 신고는 DATES 저자가 아니라 mozy70에게 보내 주세요: 프로그램의 GitHub 저장소(github.com/mozy70/DATES-by-mozy70)의 “Issues” 섹션을 이용하세요.");
+dts_tr("ko","hp_perm_3","이 구현에서 생길 수 있는 오류와 원본 DATES v4010과의 차이는 DATES나 그 저자가 아니라 이 구현과 그 개발자(mozy70)에게 속합니다. 질문과 버그 신고는 DATES 저자가 아니라 mozy70에게 보내 주세요: 프로그램의 GitHub 저장소(github.com/mozy70/DATES-by-mozy70)의 “Issues” 섹션을 이용하세요.");
+dts_tr("ko","hp_perm_5","이 내용은 약속이나 보증이 아닙니다. 이 프로그램은 GNU GPL v3 및 라이선스의 추가 조건(제7조 (b), (c))에 따라 어떠한 보증도 없이 제공됩니다.");
 dts_tr("ko","hp_perm_4","이 방법을 개발하고 발표한 DATES 저자들께 감사드립니다.");
 dts_tr("ko","hp_use_title","사용 방법");
 dts_tr("ko","hp_run_h","시작");
@@ -7036,7 +7049,7 @@ dts_tr("id","lang_note","Antarmuka tersedia dalam 15 bahasa; berkas keluaran ber
 dts_tr("id","langs_own","Setiap bahasa ditampilkan dengan nama aslinya.");
 dts_tr("id","help_title","Tentang DATES by mozy70");
 dts_tr("id","help_what","DATES (Distribution of Ancestry Tracts of Evolutionary Signals) memperkirakan berapa generasi yang lalu dua populasi sumber bercampur, berdasarkan peluruhan kovarians leluhur terhadap jarak genetik dalam genom individu target.");
-dts_tr("id","help_engine","Program ini memakai implementasi JavaScript yang setara dengan algoritma DATES v4010; tidak diperlukan instalasi maupun program eksternal. Mesin hitungnya telah diuji dengan membandingkannya dengan keluaran DATES v4010 asli.");
+dts_tr("id","help_engine","Program ini memakai implementasi JavaScript yang setara dengan algoritma DATES v4010; tidak diperlukan instalasi maupun program eksternal. Mesin hitungnya telah diuji oleh mozy70 dengan membandingkannya dengan keluaran DATES v4010 asli.");
 dts_tr("id","help_privacy","Seluruh perhitungan berlangsung di peramban Anda; berkas dataset tidak pernah meninggalkan komputer Anda dan tidak diunggah ke server mana pun.");
 dts_tr("id","help_ref","Metode: Chintalapati M, Patterson N, Moorjani P (2022). The spatiotemporal patterns of major human admixture events during the European Holocene. eLife 11:e77625. doi:10.7554/eLife.77625");
 dts_tr("id","info_title","Versi dan lingkungan");
@@ -7325,9 +7338,10 @@ dts_tr("id","ex_pngind","Juga grafik semua individu (tiga PNG per individu)");
 dts_tr("id","ex_pngset","Tampilkan nama dataset pada PNG");
 dts_tr("id","ex_png_working","Menyiapkan PNG: %s dari %s");
 dts_tr("id","hp_perm_title","Izin, tanggung jawab, dan kontak");
-dts_tr("id","hp_perm_1","DATES by mozy70 adalah implementasi DATES v4010 yang independen dan tidak resmi. Program ini bukan produk para penulis DATES maupun lembaga mereka, dan tidak menyiratkan dukungan, pengesahan, atau afiliasi dari pihak mereka.");
+dts_tr("id","hp_perm_1","DATES by mozy70 adalah implementasi DATES v4010 yang independen dan tidak resmi. Program ini bukan produk para penulis DATES maupun lembaga mereka, dan tidak menyiratkan dukungan, pengesahan, atau afiliasi dari pihak mereka. Tidak ada pernyataan dalam teks ini yang berarti bahwa para penulis DATES telah meninjau, menguji, atau menyetujui program ini.");
 dts_tr("id","hp_perm_2","Program ini diterbitkan dengan izin, tertanggal 9 Desember 2026 (waktu Turki), dari salah satu pengembang DATES dan penulis artikel metodenya.");
-dts_tr("id","hp_perm_3","Pemeliharaan program ini dan jawaban atas pertanyaan tentangnya merupakan tanggung jawab mozy70. Kirimkan pertanyaan dan laporan galat kepada mozy70, bukan kepada para penulis DATES: gunakan bagian \"Issues\" pada repositori GitHub program ini (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("id","hp_perm_3","Kesalahan yang mungkin ada dalam implementasi ini dan perbedaannya dari DATES v4010 asli adalah milik implementasi ini dan pengembangnya (mozy70), bukan milik DATES atau para penulisnya. Kirimkan pertanyaan dan laporan galat kepada mozy70, bukan kepada para penulis DATES: gunakan bagian \"Issues\" pada repositori GitHub program ini (github.com/mozy70/DATES-by-mozy70).");
+dts_tr("id","hp_perm_5","Pernyataan ini bukan janji maupun jaminan; program ini disediakan di bawah GNU GPL v3 dan ketentuan tambahan lisensinya (bagian 7 (b), (c)), tanpa jaminan apa pun.");
 dts_tr("id","hp_perm_4","Kami berterima kasih kepada para penulis DATES atas pengembangan dan penerbitan metode ini.");
 dts_tr("id","hp_use_title","Cara pakai");
 dts_tr("id","hp_run_h","Memulai");
@@ -7384,7 +7398,7 @@ dts_tr("id","hp_res_plot","Secara bawaan, grafik kurva memakai tampilan skrip pl
 dts_tr("id","test_note","Versi uji (%s): rilis pertama ini diterbitkan untuk pengujian dan mungkin mengandung kesalahan. Periksa hasil sebelum digunakan dan laporkan setiap masalah kepada mozy70 melalui GitHub Issues.");
 // DATES by mozy70 - arayuz betigi (parca 1: iskelet + Veri sekmesi; parca 2: Model + kosu; parca 3a: Sonuclar sekmesi + takvim; 3a-2: yorum yardimi; 3b: ciktilar). Butun kimlik ve siniflar dts onekli; arayuz #dts-root altinda (N15).
 (function(){"use strict";
-var $=function(id){return document.getElementById(id)},ROOT=$("dts-root"),MOTOR=$("dts-motor").textContent,ISCI=$("dts-isci").textContent,MOTOR_MD5="287ff28cae2849dd039e08e1f5cb2890",VER="1.0_test",BUILD="2026-12-09 11:27",EXDEF={orig:true,help:true,png:true,pngind:false,pngset:true},PLOTLY_VER="4.3.1",CALDEF={gen:"28",target:"2000",src:"manual"},CRITDEF={z:"2",gen:"200",nrmsd:"0.7"},MESH_LIMIT=30000000,MDEF={maxdis:"1.0",loval:"0.45",afffit:true,nochrom:"",snp:"all",binsize:"0.001",qbin:"10",samecoeffs:false,numchrom:"22",physical:false,lowsnp:"50000",fst:true,fstthr:"0.005"},SETEXT=["bed","bim","fam","pedind","geno","snp","ind"],TABS=["data","model","results","console","lang","help"];
+var $=function(id){return document.getElementById(id)},ROOT=$("dts-root"),MOTOR=$("dts-motor").textContent,ISCI=$("dts-isci").textContent,MOTOR_MD5="287ff28cae2849dd039e08e1f5cb2890",VER="1.0_test",BUILD="2026-12-09 12:38",EXDEF={orig:true,help:true,png:true,pngind:false,pngset:true},PLOTLY_VER="4.3.1",CALDEF={gen:"28",target:"2000",src:"manual"},CRITDEF={z:"2",gen:"200",nrmsd:"0.7"},MESH_LIMIT=30000000,MDEF={maxdis:"1.0",loval:"0.45",afffit:true,nochrom:"",snp:"all",binsize:"0.001",qbin:"10",samecoeffs:false,numchrom:"22",physical:false,lowsnp:"50000",fst:true,fstthr:"0.005"},SETEXT=["bed","bim","fam","pedind","geno","snp","ind"],TABS=["data","model","results","console","lang","help"];
 var S={lang:"tr",theme:"dark",tab:"data",caps:{},fatal:null,w:null,wver:"",seq:0,pend:{},db:null,gen:0,set:null,sets:[],lab:null,labRows:[],indRows:[],labSrc:"fid",popmap:null,unit:"auto",check:null,busy:false,prog:null,sel:{},nsel:0,log:[],tbl:{},md5:"",dirName:"",lastDir:null,numchrom:22,m:null,labN:{},dupIds:null,cal:null,crit:null,anno:null,rsel:"pool",rsig:"",rdirty:false,ncall:0,ex:null,exBusy:false,outDir:null};
 var IC={data:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',model:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 8.3l3.9 7.4M17 8.3l-3.9 7.4"/>',results:'<path d="M4 4v16h16M7 15l4-5 3 3 5-7"/>',console:'<path d="M5 7l5 5-5 5M12 18h7"/>',lang:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/>',moon:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>',folder:'<path d="M3 7h6l2 2h10v10H3z"/>',file:'<path d="M7 3h7l5 5v13H7zM14 3v5h5"/>',refresh:'<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/>'};
 // ---------------------------------------------------------------- yardimcilar

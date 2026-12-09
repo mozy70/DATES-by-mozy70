@@ -8,9 +8,10 @@ DATES (Distribution of Ancestry Tracts of Evolutionary Signals), iki kaynak pop�
 
 ## İzin, sorumluluk ve iletişim
 
-- DATES by mozy70, DATES v4010'un bağımsız ve resmî olmayan bir uygulamasıdır. DATES yazarlarının ya da bağlı oldukları kurumların ürünü değildir; onların onayını, desteğini ya da programla bir bağını ima etmez.
+- DATES by mozy70, DATES v4010'un bağımsız ve resmî olmayan bir uygulamasıdır. DATES yazarlarının ya da bağlı oldukları kurumların ürünü değildir; onların onayını, desteğini ya da programla bir bağını ima etmez. Bu metindeki hiçbir ifade, DATES yazarlarının programı incelediği, test ettiği ya da onayladığı anlamına gelmez.
 - Program, DATES'in geliştiricilerinden ve yöntem makalesinin yazarlarından birinin Türkiye saatiyle 9 Aralık 2026 tarihli izniyle yayımlanmaktadır.
-- Programın bakımı ve programla ilgili soruların yanıtlanması mozy70'in sorumluluğundadır. Sorularınızı ve hata bildirimlerinizi DATES yazarlarına değil mozy70'e iletin: bu deponun **Issues** bölümü (https://github.com/mozy70/DATES-by-mozy70/issues).
+- Bu uygulamada çıkabilecek hatalar ve orijinal DATES v4010'dan farklar DATES'e ya da yazarlarına değil, bu uygulamaya ve geliştiricisine (mozy70) aittir. Sorularınızı ve hata bildirimlerinizi DATES yazarlarına değil mozy70'e iletin: bu deponun **Issues** bölümü (https://github.com/mozy70/DATES-by-mozy70/issues).
+- Bu ifadeler bir taahhüt ya da garanti değildir; program GNU GPL v3 ve lisansındaki ek şartlar (madde 7 (b), (c)) çerçevesinde, hiçbir garanti olmaksızın sunulur.
 - DATES'i geliştiren ve yayımlayan yazarlara teşekkür ederiz.
 
 ## İndirme ve çalıştırma
@@ -31,7 +32,7 @@ Arayüz 15 dilde kullanılabilir (Türkçe, English, 中文, हिन्दी,
 
 ## Orijinal DATES v4010 ile karşılaştırma
 
-Programın hesap motoru, orijinal DATES v4010 ile aynı sonucu verecek biçimde yazılmış ve orijinalin çıktılarıyla karşılaştırılarak sınanmıştır: 55 testte üretilen 2.405 çıktı dosyasının 2.402'si orijinalin dosyalarıyla bayt bayt aynıdır. Kalan üç dosya tek bir testtendir; fark, kovaryans sütununda yazılan son hanededir (0,000632541 ve 0,000632540) ve o testin sonuç satırı aynıdır.
+Programın hesap motoru, orijinal DATES v4010 ile aynı sonucu verecek biçimde yazılmış ve orijinalin çıktılarıyla karşılaştırılarak mozy70 tarafından sınanmıştır: 55 testte üretilen 2.405 çıktı dosyasının 2.402'si orijinalin dosyalarıyla bayt bayt aynıdır. Kalan üç dosya tek bir testtendir; fark, kovaryans sütununda yazılan son hanededir (0,000632541 ve 0,000632540) ve o testin sonuç satırı aynıdır.
 
 ## Notlar ve sınırlar
 
@@ -70,9 +71,10 @@ DATES (Distribution of Ancestry Tracts of Evolutionary Signals) estimates how ma
 
 ## Permission, responsibility and contact
 
-- DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part.
+- DATES by mozy70 is an independent, unofficial implementation of DATES v4010. It is not a product of the DATES authors or of their institutions, and it implies no endorsement, support or affiliation on their part. Nothing in this text means that the DATES authors have reviewed, tested or approved the program.
 - This program is published with the permission, dated 9 December 2026 (Türkiye time), of one of the developers of DATES and authors of its method paper.
-- Maintaining this program and answering questions about it are the responsibility of mozy70. Please send questions and bug reports to mozy70, not to the DATES authors: use the **Issues** section of this repository (https://github.com/mozy70/DATES-by-mozy70/issues).
+- Any errors in this implementation, and any differences from the original DATES v4010, belong to this implementation and its developer (mozy70), not to DATES or its authors. Please send questions and bug reports to mozy70, not to the DATES authors: use the **Issues** section of this repository (https://github.com/mozy70/DATES-by-mozy70/issues).
+- These statements are not an undertaking or a warranty; the program is provided under the GNU GPL v3 and the additional terms of its licence (section 7 (b), (c)), without any warranty.
 - We thank the authors of DATES for developing and publishing the method.
 
 ## Download and run
@@ -93,7 +95,7 @@ The interface is available in 15 languages (Türkçe, English, 中文, हिन
 
 ## Comparison with the original DATES v4010
 
-The computation engine is written to give the same results as the original DATES v4010 and has been tested by comparison with the outputs of the original: of the 2,405 output files produced in 55 tests, 2,402 are byte-identical to the files of the original. The remaining three files belong to a single test; the difference is in the last written digit of the covariance column (0.000632541 versus 0.000632540), and the result line of that test is identical.
+The computation engine is written to give the same results as the original DATES v4010 and has been tested by mozy70 by comparison with the outputs of the original: of the 2,405 output files produced in 55 tests, 2,402 are byte-identical to the files of the original. The remaining three files belong to a single test; the difference is in the last written digit of the covariance column (0.000632541 versus 0.000632540), and the result line of that test is identical.
 
 ## Notes and limits
 
